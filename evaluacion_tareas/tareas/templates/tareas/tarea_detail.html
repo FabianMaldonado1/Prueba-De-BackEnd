@@ -1,0 +1,10 @@
+<h1>{{ object.titulo }}</h1>
+<p> {{ object. descripcion }}</p>
+<p>Prioridad: {{ object.prioridad }}</p>
+<p>Vigente: {{ object.vigente }}</p>
+<p>Fecha Limite: {{ object.fecha_limite }}</p>
+
+
+<a href="{% url 'tarea_update' object.pk %}">Editar</a>
+<a href="{%url 'tarea_delete' object.pk %}">Eliminar</a>
+<a href="{%url 'tarea_list %'}"> Volver</a>
